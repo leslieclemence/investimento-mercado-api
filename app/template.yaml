@@ -1,0 +1,31 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: SAM Template para funções Lambda
+Globals:
+  Function:
+    Timeout: 30
+    MemorySize: 128
+Resources:
+  InvestimentoMercadoApi:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: investimento-mercado-api
+      CodeUri: .
+      Handler: handler.handler
+      Runtime: python3.13
+      Architectures:
+      - arm64
+      MemorySize: 256
+      Timeout: 60
+      Description: api para dados do mercado para plataforma investimentos
+      Role: arn:aws:iam::249848547777:role/investimento-etl-api-execution-role
+      FunctionUrlConfig:
+        AuthType: NONE
+        Cors:
+          AllowOrigins:
+          - '*'
+          AllowMethods:
+          - '*'
+          AllowHeaders:
+          - '*'
+          MaxAge: 300

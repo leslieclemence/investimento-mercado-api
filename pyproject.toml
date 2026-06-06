@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+testpaths = ["app/tests"]
+pythonpath = ["app"]
+markers = [
+    "integration: testes com chamadas ou recursos externos reais",
+]

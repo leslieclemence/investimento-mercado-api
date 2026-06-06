@@ -1,0 +1,38 @@
+# Arquivos do deployer
+lambda_deployer.py
+.lambda_deployer_config.json
+camedics_lambda_deployer/
+cloudfront_back/
+
+# Git
+.git/
+.gitignore
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testes
+test_*.py
+*_test.py
+tests/
+.pytest_cache/
+
+# Documentação
+README*.md
+docs/
+
+# Logs
+*.log

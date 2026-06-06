@@ -1,0 +1,30 @@
+# SAM
+.aws-sam/
+samconfig.toml
+.lambda_deployer_config.json
+cloudfront_back/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
